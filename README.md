@@ -8,7 +8,7 @@ By simply entering basic user skin information, the model classifies the user's 
 ## 🔍 Features
 
 - 🧴 **Skin Type Diagnosis**: Normal, Oily, Dry, Combination
-- 🌿 **Sensitive Skin Detection**: Sensitive or Non-sensitive
+- 🌿 **Sensitive Skin Detection**: Sensitive(TRUE) or Non-sensitive(FALSE)
 - 💡 **Skincare Ingredient Recommendation**: Personalized suggestions for ingredients to include in your skincare routine
 
 ## 📁 Project Structure
