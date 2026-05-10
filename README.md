@@ -18,6 +18,17 @@ By simply entering basic user skin information, the model classifies the user's 
 | `final_skin.ipynb` | Jupyter Notebook for model training and skin diagnosis      |
 | `sample.csv`   | Dataset containing labels for skin types and recommended ingredients |
 
+## 📜 CSV file samples
+```bash
+image_path,skin_type,ingredients,sensitive
+
+YourImagePath,normal,"Hyaluronic Acid, Ceramide",FALSE
+
+YourImagePath,dry,"Ceramide, Hyaluronic Acid, Glycerin",TRUE
+
+YourImagePath,oily,"Glycyrrhizic Acid Dipotassium Salt, Vitamin C derivative",FALSE
+```
+
 ## ⚙️ How to Use
 
 1. Clone this repository:
