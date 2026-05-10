@@ -1,0 +1,6 @@
+image_path,skin_type,ingredients,sensitive
+YourImagePath,normal,"Hyaluronic Acid, Ceramide",FALSE
+
+YourImagePath,dry,"Ceramide, Hyaluronic Acid, Glycerin",TRUE
+
+YourImagePath,oily,"Glycyrrhizic Acid Dipotassium Salt, Vitamin C derivative",FALSE
